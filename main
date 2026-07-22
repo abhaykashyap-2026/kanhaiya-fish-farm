@@ -1,0 +1,74 @@
+export default function Home() {
+  return (
+    <main className="bg-gradient-to-b from-sky-900 via-cyan-700 to-emerald-700 text-white">
+
+      {/* Hero Section */}
+      <section className="min-h-screen flex items-center justify-center text-center px-6">
+        <div>
+          <h1 className="text-6xl font-extrabold">
+            KANHAIYA FISH FARM
+          </h1>
+
+          <p className="text-2xl mt-6 text-cyan-100">
+            Healthy Fish Seed • Fish Feed • Aquaculture Solutions
+          </p>
+
+          <p className="mt-6 max-w-3xl mx-auto text-lg text-gray-200">
+            Bihar's trusted destination for Premium Fish Seed, Fish Feed,
+            Fish Supplements, Fish Medicines and Complete Fish Farming Solutions.
+          </p>
+
+          <div className="mt-10 flex justify-center gap-5">
+            <button className="bg-green-500 px-8 py-4 rounded-full font-bold hover:scale-105 transition">
+              Order Now
+            </button>
+
+            <button className="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-sky-900 transition">
+              Explore Products
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-24 px-8">
+        <h2 className="text-4xl font-bold text-center">
+          About Kanhaiya Fish Farm
+        </h2>
+
+        <p className="max-w-4xl mx-auto mt-8 text-center text-lg">
+          We provide healthy fish seed, premium fish feed, supplements,
+          medicines, aquaculture consultancy, pond development and complete
+          fish farming support across Bihar.
+        </p>
+      </section>
+
+      {/* Products */}
+      <section className="py-24 px-8">
+        <h2 className="text-4xl font-bold text-center">
+          Our Products
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-8 mt-16">
+
+          <div className="bg-white/10 rounded-3xl p-8">
+            <h3 className="text-2xl font-bold">Fish Seed</h3>
+            <p>Healthy Fry • Fingerlings • Yearlings</p>
+          </div>
+
+          <div className="bg-white/10 rounded-3xl p-8">
+            <h3 className="text-2xl font-bold">Fish Feed</h3>
+            <p>Starter • Grower • Floating Feed</p>
+          </div>
+
+          <div className="bg-white/10 rounded-3xl p-8">
+            <h3 className="text-2xl font-bold">Fish Supplements</h3>
+            <p>Growth Booster • Vitamins • Minerals</p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  )
+}
